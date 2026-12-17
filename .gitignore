@@ -48,3 +48,12 @@ desktop.ini
 *.log
 *.stackdump
 *.dSYM/
+
+# 期末项目的本地材料
+/FinalProject/BUILD.BAT
+/FinalProject/QA/
+/FinalProject/EVIDENCE/
+/FinalProject/DEFENSE.md
+/FinalProject/项目开发文档-提交版.md
+/FinalProject/*.docx
+/FinalProject/*.zip
